@@ -1,6 +1,6 @@
 {
   "scholar_id": "nB2d3vgAAAAJ",
-  "updated_at": "2026-11-01T10:17:02Z",
+  "updated_at": "2026-11-04T10:43:07Z",
   "source": "https://scholar.google.com/citations?user=nB2d3vgAAAAJ&hl=en",
   "publications": [
     {
@@ -17,27 +17,27 @@
       "authors": "X Tan, X Wu, Z Huang, J Fu, X Tan, S Deng, Y Liu, TY Gan, B Liu",
       "venue": "Nature Communications 14 (1), 2796 , 2023",
       "year": 2023,
-      "citations": 203,
+      "citations": 207,
       "category": "hazards",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:dfsIfKJdRG4C"
-    },
-    {
-      "title": "Field analysis of water and nitrogen fate in lowland paddy fields under different water managements using HYDRUS-1D",
-      "authors": "X Tan, D Shao, W Gu, H Liu",
-      "venue": "Agricultural Water Management 150, 67-80 , 2015",
-      "year": 2015,
-      "citations": 171,
-      "category": "agri",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:0EnyYjriUFMC"
     },
     {
       "title": "Global atmospheric moisture transport associated with precipitation extremes: Mechanisms and climate change impacts",
       "authors": "B Liu, X Tan, TY Gan, X Chen, K Lin, M Lu, Z Liu",
       "venue": "Wiley Interdisciplinary Reviews: Water 7 (2), e1412 , 2020",
       "year": 2020,
-      "citations": 170,
+      "citations": 172,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:O3NaXMp0MMsC"
+    },
+    {
+      "title": "Field analysis of water and nitrogen fate in lowland paddy fields under different water managements using HYDRUS-1D",
+      "authors": "X Tan, D Shao, W Gu, H Liu",
+      "venue": "Agricultural Water Management 150, 67-80 , 2015",
+      "year": 2015,
+      "citations": 172,
+      "category": "agri",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:0EnyYjriUFMC"
     },
     {
       "title": "Contribution of human and climate change impacts to changes in streamflow of Canada.",
@@ -71,9 +71,18 @@
       "authors": "X Tan, D Shao, H Liu",
       "venue": "Agricultural Water Management 132, 69-78 , 2014",
       "year": 2014,
-      "citations": 110,
+      "citations": 111,
       "category": "water",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:9yKSN-GCB0IC"
+    },
+    {
+      "title": "Effects of temperature and soil moisture on gross nitrification and denitrification rates of a Chinese lowland paddy field soil",
+      "authors": "X Tan, D Shao, W Gu",
+      "venue": "Paddy and Water Environment, 1-12 , 2018",
+      "year": 2018,
+      "citations": 109,
+      "category": "agri",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:_Qo2XoVZTnwC"
     },
     {
       "title": "Wavelet analysis of precipitation extremes over Canadian ecoregions and teleconnections to large‐scale climate anomalies",
@@ -83,15 +92,6 @@
       "citations": 109,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:mVmsd5A6BfQC"
-    },
-    {
-      "title": "Effects of temperature and soil moisture on gross nitrification and denitrification rates of a Chinese lowland paddy field soil",
-      "authors": "X Tan, D Shao, W Gu",
-      "venue": "Paddy and Water Environment, 1-12 , 2018",
-      "year": 2018,
-      "citations": 108,
-      "category": "agri",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:_Qo2XoVZTnwC"
     },
     {
       "title": "Spatiotemporal changes of drought characteristics and their dynamic drivers in Canada",
@@ -751,6 +751,15 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:B3FOqHPlNUQC"
     },
     {
+      "title": "A new method for assessing socioeconomic drought with climate-driven challenges: Temporal water demand-balance index",
+      "authors": "Y Wang, S Liu, J Chen, Z Zhou, S Huang, X Tan, Y Tian, H Shi",
+      "venue": "Journal of Cleaner Production 522, 146355 , 2025",
+      "year": 2025,
+      "citations": 3,
+      "category": "hazards",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:XiSMed-E-HIC"
+    },
+    {
       "title": "Interpreting global terrestrial water storage dynamics and drivers with explainable deep learning",
       "authors": "H Huang, X Cai, L Li, X Wu, Z Zhao, X Tan",
       "venue": "Remote Sensing 17 (13), 2118 , 2025",
@@ -785,15 +794,6 @@
       "citations": 2,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:8AbLer7MMksC"
-    },
-    {
-      "title": "A new method for assessing socioeconomic drought with climate-driven challenges: Temporal water demand-balance index",
-      "authors": "Y Wang, S Liu, J Chen, Z Zhou, S Huang, X Tan, Y Tian, H Shi",
-      "venue": "Journal of Cleaner Production 522, 146355 , 2025",
-      "year": 2025,
-      "citations": 2,
-      "category": "hazards",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:XiSMed-E-HIC"
     },
     {
       "title": "Detection and attribution of human influence on seasonal extreme precipitation in northern Hemisphere",
