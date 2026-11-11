@@ -1,6 +1,6 @@
 {
   "scholar_id": "nB2d3vgAAAAJ",
-  "updated_at": "2026-11-04T10:43:07Z",
+  "updated_at": "2026-11-11T10:36:40Z",
   "source": "https://scholar.google.com/citations?user=nB2d3vgAAAAJ&hl=en",
   "publications": [
     {
@@ -17,7 +17,7 @@
       "authors": "X Tan, X Wu, Z Huang, J Fu, X Tan, S Deng, Y Liu, TY Gan, B Liu",
       "venue": "Nature Communications 14 (1), 2796 , 2023",
       "year": 2023,
-      "citations": 207,
+      "citations": 210,
       "category": "hazards",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:dfsIfKJdRG4C"
     },
@@ -80,7 +80,7 @@
       "authors": "X Tan, D Shao, W Gu",
       "venue": "Paddy and Water Environment, 1-12 , 2018",
       "year": 2018,
-      "citations": 109,
+      "citations": 110,
       "category": "agri",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:_Qo2XoVZTnwC"
     },
@@ -98,7 +98,7 @@
       "authors": "Y Yang, TY Gan, X Tan",
       "venue": "Atmospheric Research 232, 104695 , 2020",
       "year": 2020,
-      "citations": 98,
+      "citations": 99,
       "category": "hazards",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:hMod-77fHWUC"
     },
@@ -134,7 +134,7 @@
       "authors": "H Wu, X Su, S Huang, VP Singh, S Zhou, X Tan, X Hu",
       "venue": "Nature Climate Change 15 (4), 411-419 , 2025",
       "year": 2025,
-      "citations": 74,
+      "citations": 77,
       "category": "agri",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:dshw04ExmUIC"
     },
@@ -161,7 +161,7 @@
       "authors": "X Tan, X Wu, B Liu",
       "venue": "Environmental Research Letters 16 (5), 054017 , 2021",
       "year": 2021,
-      "citations": 67,
+      "citations": 68,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:g5m5HwL7SMYC"
     },
@@ -170,9 +170,18 @@
       "authors": "B Xu, D Shao, X Tan, X Yang, W Gu, H Li",
       "venue": "Agricultural Water Management 192, 149-158 , 2017",
       "year": 2017,
-      "citations": 65,
+      "citations": 66,
       "category": "agri",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:IWHjjKOFINEC"
+    },
+    {
+      "title": "Dynamics of hydrological-model parameters: mechanisms, problems and solutions",
+      "authors": "T Lan, K Lin, CY Xu, X Tan, X Chen",
+      "venue": "Hydrology and Earth System Sciences 24 (3), 1347-1366 , 2020",
+      "year": 2020,
+      "citations": 60,
+      "category": "water",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:GnPB-g6toBAC"
     },
     {
       "title": "Assessment of urban water security based on catastrophe theory",
@@ -184,22 +193,22 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:u-x6o8ySG0sC"
     },
     {
-      "title": "Dynamics of hydrological-model parameters: mechanisms, problems and solutions",
-      "authors": "T Lan, K Lin, CY Xu, X Tan, X Chen",
-      "venue": "Hydrology and Earth System Sciences 24 (3), 1347-1366 , 2020",
-      "year": 2020,
-      "citations": 59,
-      "category": "water",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:GnPB-g6toBAC"
-    },
-    {
       "title": "Spatiotemporal changes in precipitation extremes over Canada and their teleconnections to large-scale climate patterns",
       "authors": "Y Yang, TY Gan, X Tan",
       "venue": "Journal of Hydrometeorology 20 (2), 275-296 , 2019",
       "year": 2019,
-      "citations": 58,
+      "citations": 59,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:4JMBOYKVnBMC"
+    },
+    {
+      "title": "Inconsistent changes in global precipitation seasonality in seven precipitation datasets: X. Tan et al.",
+      "authors": "X Tan, Y Wu, B Liu, S Chen",
+      "venue": "Climate Dynamics 54 (5), 3091-3108 , 2020",
+      "year": 2020,
+      "citations": 58,
+      "category": "extreme",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:ns9cj8rnVeAC"
     },
     {
       "title": "Non-stationary analysis of the frequency and intensity of heavy precipitation over Canada and their relations to large-scale climate patterns",
@@ -209,15 +218,6 @@
       "citations": 58,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:_kc_bZDykSQC"
-    },
-    {
-      "title": "Inconsistent changes in global precipitation seasonality in seven precipitation datasets: X. Tan et al.",
-      "authors": "X Tan, Y Wu, B Liu, S Chen",
-      "venue": "Climate Dynamics 54 (5), 3091-3108 , 2020",
-      "year": 2020,
-      "citations": 57,
-      "category": "extreme",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:ns9cj8rnVeAC"
     },
     {
       "title": "Multifractality of Canadian precipitation and streamflow",
@@ -598,6 +598,15 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:D03iK_w7-QYC"
     },
     {
+      "title": "Synoptic circulation forcing of large‐scale extreme precipitation events over southeastern China",
+      "authors": "X Wu, X Tan, X Chen, Z Huang",
+      "venue": "Journal of Geophysical Research: Atmospheres 129 (17), e2024JD041396 , 2024",
+      "year": 2024,
+      "citations": 11,
+      "category": "extreme",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:NhqRSupF_l8C"
+    },
+    {
       "title": "Nonstationary stochastic simulation–based water allocation method for regional water management",
       "authors": "S Chen, D Shao, X Tan, W Gu, C Lei",
       "venue": "Journal of Water Resources Planning and Management 145 (3), 04018102 , 2019",
@@ -643,15 +652,6 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:u9iWguZQMMsC"
     },
     {
-      "title": "Synoptic circulation forcing of large‐scale extreme precipitation events over southeastern China",
-      "authors": "X Wu, X Tan, X Chen, Z Huang",
-      "venue": "Journal of Geophysical Research: Atmospheres 129 (17), e2024JD041396 , 2024",
-      "year": 2024,
-      "citations": 9,
-      "category": "extreme",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:NhqRSupF_l8C"
-    },
-    {
       "title": "Dynamics-constrained rainfall projection reveals substantial increase in population exposure to unprecedented floods in the North China Plain",
       "authors": "L Yang, J Zhang, F Zhao, D Wright, C Li, D Yamazaki, X Tan, M Yu, ...",
       "venue": "Communications Earth & Environment 6 (1), 482 , 2025",
@@ -659,6 +659,15 @@
       "citations": 8,
       "category": "hazards",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:uWQEDVKXjbEC"
+    },
+    {
+      "title": "Increased dependency of regional drought termination on landfalling tropical cyclones",
+      "authors": "Y Liu, X Tan, X Wu, X Tan, C Lai, H Shi, TY Gan",
+      "venue": "Communications Earth & Environment 6 (1), 566 , 2025",
+      "year": 2025,
+      "citations": 7,
+      "category": "hazards",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:p2g8aNsByqUC"
     },
     {
       "title": "Intensity-duration-frequency curves in the Guangdong-Hong Kong-Macao Greater Bay Area inferred from the Bayesian hierarchical model",
@@ -686,15 +695,6 @@
       "citations": 6,
       "category": "water",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:WbkHhVStYXYC"
-    },
-    {
-      "title": "Increased dependency of regional drought termination on landfalling tropical cyclones",
-      "authors": "Y Liu, X Tan, X Wu, X Tan, C Lai, H Shi, TY Gan",
-      "venue": "Communications Earth & Environment 6 (1), 566 , 2025",
-      "year": 2025,
-      "citations": 6,
-      "category": "hazards",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:p2g8aNsByqUC"
     },
     {
       "title": "Climate change dominates historical runoff variations at multiple time scales in typical agricultural basin of South China",
