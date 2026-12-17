@@ -1,6 +1,6 @@
 {
   "scholar_id": "nB2d3vgAAAAJ",
-  "updated_at": "2026-12-14T18:53:16Z",
+  "updated_at": "2026-12-17T09:30:20Z",
   "source": "https://scholar.google.com/citations?user=nB2d3vgAAAAJ&hl=en",
   "publications": [
     {
@@ -17,7 +17,7 @@
       "authors": "X Tan, X Wu, Z Huang, J Fu, X Tan, S Deng, Y Liu, TY Gan, B Liu",
       "venue": "Nature Communications 14 (1), 2796 , 2023",
       "year": 2023,
-      "citations": 225,
+      "citations": 228,
       "category": "hazards",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:dfsIfKJdRG4C"
     },
@@ -67,6 +67,15 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:RYcK_YlVTxYC"
     },
     {
+      "title": "Simulating soil water regime in lowland paddy fields under different water managements using HYDRUS-1D",
+      "authors": "X Tan, D Shao, H Liu",
+      "venue": "Agricultural Water Management 132, 69-78 , 2014",
+      "year": 2014,
+      "citations": 113,
+      "category": "water",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:9yKSN-GCB0IC"
+    },
+    {
       "title": "Effects of temperature and soil moisture on gross nitrification and denitrification rates of a Chinese lowland paddy field soil",
       "authors": "X Tan, D Shao, W Gu",
       "venue": "Paddy and Water Environment, 1-12 , 2018",
@@ -74,15 +83,6 @@
       "citations": 112,
       "category": "agri",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:_Qo2XoVZTnwC"
-    },
-    {
-      "title": "Simulating soil water regime in lowland paddy fields under different water managements using HYDRUS-1D",
-      "authors": "X Tan, D Shao, H Liu",
-      "venue": "Agricultural Water Management 132, 69-78 , 2014",
-      "year": 2014,
-      "citations": 112,
-      "category": "water",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:9yKSN-GCB0IC"
     },
     {
       "title": "Wavelet analysis of precipitation extremes over Canadian ecoregions and teleconnections to large‐scale climate anomalies",
@@ -116,7 +116,7 @@
       "authors": "H Wu, X Su, S Huang, VP Singh, S Zhou, X Tan, X Hu",
       "venue": "Nature Climate Change 15 (4), 411-419 , 2025",
       "year": 2025,
-      "citations": 86,
+      "citations": 87,
       "category": "agri",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:dshw04ExmUIC"
     },
@@ -161,7 +161,7 @@
       "authors": "X Tan, X Wu, B Liu",
       "venue": "Environmental Research Letters 16 (5), 054017 , 2021",
       "year": 2021,
-      "citations": 68,
+      "citations": 69,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:g5m5HwL7SMYC"
     },
@@ -170,7 +170,7 @@
       "authors": "B Xu, D Shao, X Tan, X Yang, W Gu, H Li",
       "venue": "Agricultural Water Management 192, 149-158 , 2017",
       "year": 2017,
-      "citations": 68,
+      "citations": 69,
       "category": "agri",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:IWHjjKOFINEC"
     },
@@ -537,8 +537,8 @@
     {
       "title": "Global characteristics of drought propagation from surface water to groundwater",
       "authors": "L Liu, Z Zhou, W Li, S Huang, X Tan, T Tang, S Liu, H Shi",
-      "venue": "Journal of Hydrology, 134734 , 2025",
-      "year": 2025,
+      "venue": "Journal of Hydrology 665, 134734 , 2026",
+      "year": 2026,
       "citations": 16,
       "category": "hazards",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:K3LRdlH-MEoC"
@@ -571,6 +571,15 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:qUcmZB5y_30C"
     },
     {
+      "title": "Intensifying hydroclimate whiplash from a 3D perspective",
+      "authors": "J Fu, Y Lu, B Liu, X Tan, J Wei, X Tan, Z Huang, X Chen",
+      "venue": "Water Resources Research 61 (11), e2025WR040607 , 2025",
+      "year": 2025,
+      "citations": 13,
+      "category": "hazards",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:Tiz5es2fbqcC"
+    },
+    {
       "title": "Response of precipitation to extensive urbanization over the Pearl River Delta metropolitan region",
       "authors": "B Liu, S Chen, X Tan, X Chen",
       "venue": "Environmental earth sciences 80 (1), 9 , 2021",
@@ -587,15 +596,6 @@
       "citations": 13,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:TFP_iSt0sucC"
-    },
-    {
-      "title": "Intensifying hydroclimate whiplash from a 3D perspective",
-      "authors": "J Fu, Y Lu, B Liu, X Tan, J Wei, X Tan, Z Huang, X Chen",
-      "venue": "Water Resources Research 61 (11), e2025WR040607 , 2025",
-      "year": 2025,
-      "citations": 12,
-      "category": "hazards",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:Tiz5es2fbqcC"
     },
     {
       "title": "Effects of urbanization on changes in precipitation extremes in Guangdong-Hong Kong-Macao greater bay area, China",
