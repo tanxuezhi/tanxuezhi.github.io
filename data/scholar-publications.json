@@ -1,6 +1,6 @@
 {
   "scholar_id": "nB2d3vgAAAAJ",
-  "updated_at": "2026-12-24T10:00:14Z",
+  "updated_at": "2026-12-28T11:04:23Z",
   "source": "https://scholar.google.com/citations?user=nB2d3vgAAAAJ&hl=en",
   "publications": [
     {
@@ -17,7 +17,7 @@
       "authors": "X Tan, X Wu, Z Huang, J Fu, X Tan, S Deng, Y Liu, TY Gan, B Liu",
       "venue": "Nature Communications 14 (1), 2796 , 2023",
       "year": 2023,
-      "citations": 230,
+      "citations": 231,
       "category": "hazards",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:dfsIfKJdRG4C"
     },
@@ -26,7 +26,7 @@
       "authors": "B Liu, X Tan, TY Gan, X Chen, K Lin, M Lu, Z Liu",
       "venue": "Wiley Interdisciplinary Reviews: Water 7 (2), e1412 , 2020",
       "year": 2020,
-      "citations": 179,
+      "citations": 180,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:O3NaXMp0MMsC"
     },
@@ -40,6 +40,15 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:0EnyYjriUFMC"
     },
     {
+      "title": "Global changes in baseflow under the impacts of changing climate and vegetation",
+      "authors": "X Tan, B Liu, X Tan",
+      "venue": "Water Resources Research 56 (9), e2020WR027349 , 2020",
+      "year": 2020,
+      "citations": 130,
+      "category": "water",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:RYcK_YlVTxYC"
+    },
+    {
       "title": "Contribution of human and climate change impacts to changes in streamflow of Canada.",
       "authors": "X Tan, TY Gan",
       "venue": "Scientific reports 5, 17767-17767 , 2015",
@@ -47,15 +56,6 @@
       "citations": 130,
       "category": "water",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:MXK_kJrjxJIC"
-    },
-    {
-      "title": "Global changes in baseflow under the impacts of changing climate and vegetation",
-      "authors": "X Tan, B Liu, X Tan",
-      "venue": "Water Resources Research 56 (9), e2020WR027349 , 2020",
-      "year": 2020,
-      "citations": 129,
-      "category": "water",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:RYcK_YlVTxYC"
     },
     {
       "title": "Assessment of CFSR, ERA-Interim, JRA-55, MERRA-2, NCEP-2 reanalysis data for drought analysis over China",
@@ -80,7 +80,7 @@
       "authors": "X Tan, D Shao, W Gu",
       "venue": "Paddy and Water Environment, 1-12 , 2018",
       "year": 2018,
-      "citations": 113,
+      "citations": 114,
       "category": "agri",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:_Qo2XoVZTnwC"
     },
@@ -116,7 +116,7 @@
       "authors": "H Wu, X Su, S Huang, VP Singh, S Zhou, X Tan, X Hu",
       "venue": "Nature Climate Change 15 (4), 411-419 , 2025",
       "year": 2025,
-      "citations": 87,
+      "citations": 88,
       "category": "agri",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:dshw04ExmUIC"
     },
@@ -134,7 +134,7 @@
       "authors": "XZ Tan, Y Li, XX Wu, C Dai, XL Zhang, YP Cai",
       "venue": "Journal of Hydrology: Regional Studies 51, 101624 , 2024",
       "year": 2024,
-      "citations": 80,
+      "citations": 81,
       "category": "hazards",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:pyW8ca7W8N0C"
     },
@@ -161,7 +161,7 @@
       "authors": "X Tan, X Wu, B Liu",
       "venue": "Environmental Research Letters 16 (5), 054017 , 2021",
       "year": 2021,
-      "citations": 69,
+      "citations": 70,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:g5m5HwL7SMYC"
     },
@@ -215,9 +215,18 @@
       "authors": "X Tan, Y Wu, B Liu, S Chen",
       "venue": "Climate Dynamics 54 (5), 3091-3108 , 2020",
       "year": 2020,
-      "citations": 57,
+      "citations": 58,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:ns9cj8rnVeAC"
+    },
+    {
+      "title": "Thermodynamically enhanced precipitation extremes due to counterbalancing influences of anthropogenic greenhouse gases and aerosols",
+      "authors": "Z Huang, X Tan, TY Gan, B Liu, X Chen",
+      "venue": "Nature Water 1 (7), 614-625 , 2023",
+      "year": 2023,
+      "citations": 56,
+      "category": "extreme",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:yD5IFk8b50cC"
     },
     {
       "title": "Multifractality of Canadian precipitation and streamflow",
@@ -227,15 +236,6 @@
       "citations": 56,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:dhFuZR0502QC"
-    },
-    {
-      "title": "Thermodynamically enhanced precipitation extremes due to counterbalancing influences of anthropogenic greenhouse gases and aerosols",
-      "authors": "Z Huang, X Tan, TY Gan, B Liu, X Chen",
-      "venue": "Nature Water 1 (7), 614-625 , 2023",
-      "year": 2023,
-      "citations": 55,
-      "category": "extreme",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:yD5IFk8b50cC"
     },
     {
       "title": "Simulation and optimization of multi-reservoir operation in inter-basin water transfer system",
@@ -251,7 +251,7 @@
       "authors": "X Tan, TY Gan, DE Horton",
       "venue": "Global Change Biology , 2018",
       "year": 2018,
-      "citations": 50,
+      "citations": 51,
       "category": "water",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:hFOr9nPyWt4C"
     },
@@ -350,7 +350,7 @@
       "authors": "X Cai, L Li, JB Fisher, Z Zeng, S Zhou, X Tan, B Liu, X Chen",
       "venue": "Journal of Hydrology 622, 129696 , 2023",
       "year": 2023,
-      "citations": 33,
+      "citations": 32,
       "category": "agri",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:cFHS6HbyZ2cC"
     },
@@ -422,7 +422,7 @@
       "authors": "X Wu, X Tan, B Liu, H Chen, X Chen",
       "venue": "Journal of Climate 35 (13), 4131-4146 , 2022",
       "year": 2022,
-      "citations": 24,
+      "citations": 25,
       "category": "hazards",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:SeFeTyx0c_EC"
     },
@@ -580,6 +580,15 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:Tiz5es2fbqcC"
     },
     {
+      "title": "Synoptic circulation forcing of large‐scale extreme precipitation events over southeastern China",
+      "authors": "X Wu, X Tan, X Chen, Z Huang",
+      "venue": "Journal of Geophysical Research: Atmospheres 129 (17), e2024JD041396 , 2024",
+      "year": 2024,
+      "citations": 13,
+      "category": "extreme",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:NhqRSupF_l8C"
+    },
+    {
       "title": "Response of precipitation to extensive urbanization over the Pearl River Delta metropolitan region",
       "authors": "B Liu, S Chen, X Tan, X Chen",
       "venue": "Environmental earth sciences 80 (1), 9 , 2021",
@@ -596,15 +605,6 @@
       "citations": 13,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:TFP_iSt0sucC"
-    },
-    {
-      "title": "Synoptic circulation forcing of large‐scale extreme precipitation events over southeastern China",
-      "authors": "X Wu, X Tan, X Chen, Z Huang",
-      "venue": "Journal of Geophysical Research: Atmospheres 129 (17), e2024JD041396 , 2024",
-      "year": 2024,
-      "citations": 12,
-      "category": "extreme",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:NhqRSupF_l8C"
     },
     {
       "title": "Effects of urbanization on changes in precipitation extremes in Guangdong-Hong Kong-Macao greater bay area, China",
@@ -733,6 +733,15 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:qjMakFHDy7sC"
     },
     {
+      "title": "A new method for assessing socioeconomic drought with climate-driven challenges: Temporal water demand-balance index",
+      "authors": "Y Wang, S Liu, J Chen, Z Zhou, S Huang, X Tan, Y Tian, H Shi",
+      "venue": "Journal of Cleaner Production 522, 146355 , 2025",
+      "year": 2025,
+      "citations": 4,
+      "category": "hazards",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:XiSMed-E-HIC"
+    },
+    {
       "title": "A Dynamic Game Model for Emergency Resource Managers and Compound Disasters Induced by Heavy Rainstorms",
       "authors": "Y Wu, X Tan, H Mo, X Li, Y Zhang, F Yang, L Song, Y He, X Chen",
       "venue": "Water 16 (20), 2959 , 2024",
@@ -749,15 +758,6 @@
       "citations": 4,
       "category": "extreme",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:B3FOqHPlNUQC"
-    },
-    {
-      "title": "A new method for assessing socioeconomic drought with climate-driven challenges: Temporal water demand-balance index",
-      "authors": "Y Wang, S Liu, J Chen, Z Zhou, S Huang, X Tan, Y Tian, H Shi",
-      "venue": "Journal of Cleaner Production 522, 146355 , 2025",
-      "year": 2025,
-      "citations": 3,
-      "category": "hazards",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:XiSMed-E-HIC"
     },
     {
       "title": "Detection and attribution of human influence on seasonal extreme precipitation in northern Hemisphere",
@@ -850,6 +850,15 @@
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:08ZZubdj9fEC"
     },
     {
+      "title": "Asymmetric dynamic and thermodynamic contributions of upper-and low-level jets amplify extratropical cyclone precipitation",
+      "authors": "X Wu, Z Huang, X Tan, T Zhao, Y Xiong, B Liu",
+      "venue": "npj Climate and Atmospheric Science , 2026",
+      "year": 2026,
+      "citations": 0,
+      "category": "hazards",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:V3AGJWp-ZtQC"
+    },
+    {
       "title": "Sub-seasonal wet-dry transitions mark global wildfire hotspots",
       "authors": "K He, D Zhao, X Chen, J Abatzoglou, C Dong, A AghaKouchak, CY Xu, ...",
       "venue": "Nature Communications , 2026",
@@ -897,11 +906,11 @@
     {
       "title": "Regional atmospheric pattern shifts associated with weather whiplash events in the upper Yangtze River Basin",
       "authors": "E Zhang, W Li, S Chen, W Gu, X Zhai, X Tan",
-      "venue": "Journal of Hydrology, 136266 , 2026",
+      "venue": "Journal of Hydrology 679, 136266 , 2026",
       "year": 2026,
       "citations": 0,
       "category": "hazards",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&pagesize=100&citation_for_view=nB2d3vgAAAAJ:eJXPG6dFmWUC"
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=nB2d3vgAAAAJ&cstart=100&pagesize=100&citation_for_view=nB2d3vgAAAAJ:eJXPG6dFmWUC"
     },
     {
       "title": "Physics‐aware gated spatiotemporal fusion network for adaptive large‐scale atmospheric circulation guidance in wind speed prediction",
